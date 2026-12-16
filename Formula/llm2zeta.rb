@@ -1,7 +1,6 @@
 class Llm2zeta < Formula
   desc "Bridge Zed Edit Predictions to modern LLM wire protocols"
   homepage "https://github.com/zzqDeco/llm2zeta"
-  version "0.2.0"
   license "MIT"
 
   on_macos do
