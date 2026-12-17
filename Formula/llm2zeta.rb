@@ -5,25 +5,25 @@ class Llm2zeta < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.0/llm2zeta-v0.2.0-darwin-arm64"
-      sha256 "5113f436d09d5ff6a1880e0e71d4733be9687f35b26dbf4bef4104e586f3f569"
+      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.1/llm2zeta-v0.2.1-darwin-arm64"
+      sha256 "65bb2cec4d8142f6120ab167019864e85d89c54497378cfb8f1058c9274df6d7"
     end
 
     on_intel do
-      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.0/llm2zeta-v0.2.0-darwin-amd64"
-      sha256 "1195ad7a2d90ed350dbe88b98dd905765358ad516b0ab58bc8bcb0d9f08553a7"
+      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.1/llm2zeta-v0.2.1-darwin-amd64"
+      sha256 "894e5d1a3c19fff2da1147616dcc3d150f0fcc74644fad779bba77298a0791f7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.0/llm2zeta-v0.2.0-linux-arm64"
-      sha256 "98c805499b258b51eed816bab399d8a9def5bbfc955e9506c5aafddc52c81825"
+      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.1/llm2zeta-v0.2.1-linux-arm64"
+      sha256 "c8b3d9c3767e8ae644b017730d2c324df68c6bf1a26cd364ab9ca6e190b69fdc"
     end
 
     on_intel do
-      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.0/llm2zeta-v0.2.0-linux-amd64"
-      sha256 "f591d456b456466f2570ba592a6e737a219ff72d3870bbcc5a3a96b0e6b0033b"
+      url "https://github.com/zzqDeco/llm2zeta/releases/download/v0.2.1/llm2zeta-v0.2.1-linux-amd64"
+      sha256 "7741e1fd7a1c9c0f901620137d506364f03612d3f2334d0098efaa1722661ca5"
     end
   end
 
